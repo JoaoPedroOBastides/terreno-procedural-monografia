@@ -1,0 +1,9 @@
+{
+  "tile": "S24W047.hgt",
+  "tamanho": 513,
+  "n_aceitas": 10,
+  "min_relief": 300.0,
+  "max_flat": 0.05,
+  "seed": 42,
+  "relevo_mediano_aceitas_m": 449.0
+}
